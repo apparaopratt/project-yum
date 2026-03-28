@@ -1,0 +1,520 @@
+{
+  "schema_version": "1.1",
+  "source_document_id": "history_pdf_001",
+  "source_type": "chat_export_pdf",
+  "batch_id": "smoker_techniques_v1",
+  "created_at": "2026-03-27T00:00:00Z",
+  "items": [
+    {
+      "extraction_id": "smoker-tech-001",
+      "idempotency_key": "technique_smoker_light_dry_brine_thick_fish_v1",
+      "item_type": "technique",
+      "title": "Light dry brine for thick fish before smoking",
+      "confidence": 0.95,
+      "status": "candidate",
+      "needs_review": true,
+      "source_pages": [1],
+      "source_section_title": "Dry brining fish for pellet smoker",
+      "raw_excerpt": "Dry brining works well when you’re smoking at low temps... For your pellet smoker situation... Dry brining 2–4 hours is actually beneficial.",
+      "tags": ["smoker", "fish", "dry_brine", "atlantic_salmon", "steelhead"],
+      "data": {
+        "name": "Light dry brine for thick fish before smoking",
+        "name_normalized": "light_dry_brine_thick_fish_before_smoking",
+        "technique_kind": "smoking_method",
+        "summary": "Use a light, short dry brine for thicker Atlantic salmon or steelhead when smoking low and slow.",
+        "applies_to": {
+          "ingredients": ["atlantic_salmon", "steelhead"],
+          "ingredient_categories": ["fatty_fish", "medium_fat_fish"],
+          "thickness_range_inches": {
+            "min": 0.75,
+            "max": 1.25
+          }
+        },
+        "equipment": ["pellet_smoker"],
+        "prep": {
+          "dry_brine": {
+            "recommended": true,
+            "light_vs_heavy": "light_only",
+            "salt_amount_per_lb": null,
+            "duration_hours_min": 2,
+            "duration_hours_max": 4,
+            "notes": "Seasoning, not curing. Not an overnight sugar-salt cure."
+          },
+          "pellicle": {
+            "recommended": false,
+            "duration_minutes_min": null,
+            "duration_minutes_max": null,
+            "notes": null
+          }
+        },
+        "cook": {
+          "smoker_temp_f_min": 180,
+          "smoker_temp_f_max": 225,
+          "cook_time_minutes_min": null,
+          "cook_time_minutes_max": null,
+          "placement": ["skin_side_down"],
+          "flip": false,
+          "wood": [],
+          "stagger_start": {
+            "recommended": false,
+            "lead_item": null,
+            "delay_minutes_min": null,
+            "delay_minutes_max": null
+          }
+        },
+        "pull_temps_f": {
+          "target_min": 125,
+          "target_max": 130,
+          "by_fish": []
+        },
+        "post_cook": {
+          "rest_minutes_min": null,
+          "rest_minutes_max": null,
+          "meal_prep_cooling_steps": [],
+          "serve_notes": [],
+          "storage_notes": []
+        },
+        "benefits": [
+          "better smoke adhesion",
+          "slightly firmer surface",
+          "helps fish stay moist internally"
+        ],
+        "risks": [
+          "heavy cure gives the wrong texture",
+          "not ideal for delicate hot-and-fast fish cooking"
+        ],
+        "decision_rules": [
+          "Use light dry brine for low-temp smoking of thicker fish",
+          "Skip dry brine for delicate pan-seared fish or when very soft texture is desired"
+        ]
+      }
+    },
+    {
+      "extraction_id": "smoker-tech-002",
+      "idempotency_key": "technique_smoker_1_inch_skin_on_salmon_or_steelhead_v1",
+      "item_type": "technique",
+      "title": "Smoking 1-inch skin-on salmon or steelhead",
+      "confidence": 0.97,
+      "status": "candidate",
+      "needs_review": true,
+      "source_pages": [1],
+      "source_section_title": "Ideal smoking plan for 1-inch fillet",
+      "raw_excerpt": "About 1 inch thick at the center, skin on... Temp: 190–200°F... Wood: Apple, alder, or cherry... Pull at 128–130°F or 132–135°F.",
+      "tags": ["smoker", "fish", "atlantic_salmon", "steelhead", "1_inch_fillet"],
+      "data": {
+        "name": "Smoking 1-inch skin-on salmon or steelhead",
+        "name_normalized": "smoking_1_inch_skin_on_salmon_or_steelhead",
+        "technique_kind": "smoking_method",
+        "summary": "Low-temperature pellet-smoker method for a 1-inch fillet with controlled texture and minimal albumin.",
+        "applies_to": {
+          "ingredients": ["atlantic_salmon", "steelhead"],
+          "ingredient_categories": ["fatty_fish", "medium_fat_fish"],
+          "thickness_range_inches": {
+            "min": 1.0,
+            "max": 1.0
+          }
+        },
+        "equipment": ["pellet_smoker"],
+        "prep": {
+          "dry_brine": {
+            "recommended": true,
+            "light_vs_heavy": "light_only",
+            "salt_amount_per_lb": "0.5 tsp kosher salt",
+            "duration_hours_min": 1,
+            "duration_hours_max": 3,
+            "notes": "Skip if you want silkier interior."
+          },
+          "pellicle": {
+            "recommended": true,
+            "duration_minutes_min": 45,
+            "duration_minutes_max": 60,
+            "notes": "Surface should feel slightly tacky, not wet."
+          }
+        },
+        "cook": {
+          "smoker_temp_f_min": 190,
+          "smoker_temp_f_max": 200,
+          "cook_time_minutes_min": 35,
+          "cook_time_minutes_max": 55,
+          "placement": ["skin_side_down"],
+          "flip": false,
+          "wood": ["apple", "alder", "cherry"],
+          "stagger_start": {
+            "recommended": false,
+            "lead_item": null,
+            "delay_minutes_min": null,
+            "delay_minutes_max": null
+          }
+        },
+        "pull_temps_f": {
+          "target_min": 128,
+          "target_max": 135,
+          "by_fish": [
+            {
+              "fish": "atlantic_salmon_or_steelhead",
+              "pull_temp_min": 128,
+              "pull_temp_max": 130,
+              "result": "buttery, almost medium-rare center"
+            },
+            {
+              "fish": "atlantic_salmon_or_steelhead",
+              "pull_temp_min": 132,
+              "pull_temp_max": 135,
+              "result": "flaky but moist"
+            }
+          ]
+        },
+        "post_cook": {
+          "rest_minutes_min": 5,
+          "rest_minutes_max": 7,
+          "meal_prep_cooling_steps": [],
+          "serve_notes": [
+            "Optional finish: light brush of olive oil, lemon, tiny sprinkle of flaky salt"
+          ],
+          "storage_notes": []
+        },
+        "benefits": [
+          "controlled texture",
+          "good smoke adherence",
+          "minimal albumin"
+        ],
+        "risks": [
+          "going to 225°F increases albumin",
+          "overshooting temp firms fish too much"
+        ],
+        "decision_rules": [
+          "Use 190–200°F rather than 225°F when texture matters most",
+          "Pull lower for buttery center, slightly higher for flaky texture"
+        ]
+      }
+    },
+    {
+      "extraction_id": "smoker-tech-003",
+      "idempotency_key": "technique_smoker_meal_prep_salmon_steelhead_together_195f_v1",
+      "item_type": "technique",
+      "title": "Meal-prep smoking salmon and steelhead together",
+      "confidence": 0.94,
+      "status": "candidate",
+      "needs_review": true,
+      "source_pages": [1],
+      "source_section_title": "Smoking both together for meal prep",
+      "raw_excerpt": "Smoking Both Together (1-inch fillets) Smoker Temp: 195°F... Pull Temps Reminder: Atlantic salmon / steelhead → 125°F...",
+      "tags": ["smoker", "meal_prep", "atlantic_salmon", "steelhead"],
+      "data": {
+        "name": "Meal-prep smoking salmon and steelhead together",
+        "name_normalized": "meal_prep_smoking_salmon_and_steelhead_together",
+        "technique_kind": "smoking_method",
+        "summary": "Joint low-temp smoker workflow for cleaner texture, even doneness, and better cold-storage performance.",
+        "applies_to": {
+          "ingredients": ["atlantic_salmon", "steelhead"],
+          "ingredient_categories": ["fatty_fish", "medium_fat_fish"],
+          "thickness_range_inches": {
+            "min": 1.0,
+            "max": 1.0
+          }
+        },
+        "equipment": ["pellet_smoker"],
+        "prep": {
+          "dry_brine": {
+            "recommended": true,
+            "light_vs_heavy": "light_only",
+            "salt_amount_per_lb": null,
+            "duration_hours_min": null,
+            "duration_hours_max": null,
+            "notes": "Helps storage texture and reduces white protein leakage."
+          },
+          "pellicle": {
+            "recommended": true,
+            "duration_minutes_min": null,
+            "duration_minutes_max": null,
+            "notes": "Creates tacky surface, improves smoke adhesion and texture."
+          }
+        },
+        "cook": {
+          "smoker_temp_f_min": 195,
+          "smoker_temp_f_max": 195,
+          "cook_time_minutes_min": null,
+          "cook_time_minutes_max": null,
+          "placement": ["skin_side_down"],
+          "flip": false,
+          "wood": [],
+          "stagger_start": {
+            "recommended": false,
+            "lead_item": null,
+            "delay_minutes_min": null,
+            "delay_minutes_max": null
+          }
+        },
+        "pull_temps_f": {
+          "target_min": 120,
+          "target_max": 125,
+          "by_fish": [
+            {
+              "fish": "atlantic_salmon",
+              "pull_temp_min": 125,
+              "pull_temp_max": 125,
+              "result": "meal-prep safe and moist"
+            },
+            {
+              "fish": "steelhead",
+              "pull_temp_min": 125,
+              "pull_temp_max": 125,
+              "result": "leaner but still moist"
+            },
+            {
+              "fish": "sockeye",
+              "pull_temp_min": 120,
+              "pull_temp_max": 122,
+              "result": "avoid drying out"
+            },
+            {
+              "fish": "mahi_mahi",
+              "pull_temp_min": 120,
+              "pull_temp_max": 122,
+              "result": "keep lean fish moist"
+            }
+          ]
+        },
+        "post_cook": {
+          "rest_minutes_min": null,
+          "rest_minutes_max": null,
+          "meal_prep_cooling_steps": [
+            "Slightly undercook rather than overcook for room-temp lunches"
+          ],
+          "serve_notes": [
+            "For room-temp lunches, prioritize moisture retention by midweek"
+          ],
+          "storage_notes": [
+            "Technique is optimized for clean texture and good cold storage performance"
+          ]
+        },
+        "benefits": [
+          "minimal albumin",
+          "better cold storage performance",
+          "good room-temp eating quality"
+        ],
+        "risks": [
+          "higher temps tighten texture after chilling"
+        ],
+        "decision_rules": [
+          "Use 195°F as a sweet spot for meal-prep fish",
+          "Slightly undercook rather than overcook if fish will be eaten later at room temp"
+        ]
+      }
+    },
+    {
+      "extraction_id": "smoker-tech-004",
+      "idempotency_key": "technique_smoker_shared_225f_atlantic_salmon_steelhead_v1",
+      "item_type": "technique",
+      "title": "Shared 225°F smoker workflow for Atlantic salmon and steelhead",
+      "confidence": 0.92,
+      "status": "candidate",
+      "needs_review": true,
+      "source_pages": [1],
+      "source_section_title": "Smoker setup for Atlantic and steelhead together",
+      "raw_excerpt": "Temp: 225°F... Atlantic Salmon Pull at 125–130°F... Steelhead Trout Pull at 123–125°F...",
+      "tags": ["smoker", "fish", "atlantic_salmon", "steelhead", "225f"],
+      "data": {
+        "name": "Shared 225°F smoker workflow for Atlantic salmon and steelhead",
+        "name_normalized": "shared_225f_smoker_workflow_atlantic_salmon_and_steelhead",
+        "technique_kind": "smoking_method",
+        "summary": "Higher-temp shared smoker session with species-specific pull temps and meal-prep cooling steps.",
+        "applies_to": {
+          "ingredients": ["atlantic_salmon", "steelhead"],
+          "ingredient_categories": ["fatty_fish", "medium_fat_fish"],
+          "thickness_range_inches": {
+            "min": 0.75,
+            "max": 1.25
+          }
+        },
+        "equipment": ["pellet_smoker"],
+        "prep": {
+          "dry_brine": {
+            "recommended": null,
+            "light_vs_heavy": null,
+            "salt_amount_per_lb": null,
+            "duration_hours_min": null,
+            "duration_hours_max": null,
+            "notes": null
+          },
+          "pellicle": {
+            "recommended": null,
+            "duration_minutes_min": null,
+            "duration_minutes_max": null,
+            "notes": null
+          }
+        },
+        "cook": {
+          "smoker_temp_f_min": 225,
+          "smoker_temp_f_max": 225,
+          "cook_time_minutes_min": 25,
+          "cook_time_minutes_max": 45,
+          "placement": [
+            "skin_side_down",
+            "thicker_fish_in_hotter_zone",
+            "thinner_fish_on_cooler_edge"
+          ],
+          "flip": false,
+          "wood": ["apple", "cherry", "alder"],
+          "stagger_start": {
+            "recommended": false,
+            "lead_item": null,
+            "delay_minutes_min": null,
+            "delay_minutes_max": null
+          }
+        },
+        "pull_temps_f": {
+          "target_min": 123,
+          "target_max": 130,
+          "by_fish": [
+            {
+              "fish": "atlantic_salmon",
+              "pull_temp_min": 125,
+              "pull_temp_max": 130,
+              "result": "more forgiving because of higher fat"
+            },
+            {
+              "fish": "steelhead",
+              "pull_temp_min": 123,
+              "pull_temp_max": 125,
+              "result": "finishes slightly faster"
+            }
+          ]
+        },
+        "post_cook": {
+          "rest_minutes_min": 10,
+          "rest_minutes_max": 10,
+          "meal_prep_cooling_steps": [
+            "Rest uncovered 10 minutes",
+            "Refrigerate uncovered 10–15 minutes",
+            "Then seal containers"
+          ],
+          "serve_notes": [
+            "Eat steelhead earlier in the week",
+            "Use olive oil, lemon, and flaky salt before room-temp lunch service"
+          ],
+          "storage_notes": [
+            "Atlantic salmon lasts longer because fat protects texture"
+          ]
+        },
+        "benefits": [
+          "easy shared smoker session",
+          "works well for weekly lunch prep"
+        ],
+        "risks": [
+          "steelhead can finish earlier and overcook if not checked"
+        ],
+        "decision_rules": [
+          "Start checking at 20 minutes",
+          "Eat steelhead Mon/Tue and Atlantic salmon Wed/Thu"
+        ]
+      }
+    },
+    {
+      "extraction_id": "smoker-tech-005",
+      "idempotency_key": "technique_smoker_salmon_first_then_mahi_mahi_v1",
+      "item_type": "technique",
+      "title": "Smoke salmon first, then add mahi-mahi",
+      "confidence": 0.96,
+      "status": "candidate",
+      "needs_review": true,
+      "source_pages": [1],
+      "source_section_title": "Shared temperature for salmon and mahi-mahi",
+      "raw_excerpt": "225°F... Put salmon on first... Smoke ~15–20 minutes... Add mahi-mahi afterward...",
+      "tags": ["smoker", "fish", "atlantic_salmon", "mahi_mahi", "staggered_start"],
+      "data": {
+        "name": "Smoke salmon first, then add mahi-mahi",
+        "name_normalized": "smoke_salmon_first_then_add_mahi_mahi",
+        "technique_kind": "smoking_method",
+        "summary": "Run both fish in one smoker session at the same temperature, but stagger starts because mahi-mahi cooks faster.",
+        "applies_to": {
+          "ingredients": ["atlantic_salmon", "mahi_mahi"],
+          "ingredient_categories": ["fatty_fish", "lean_fish"],
+          "thickness_range_inches": {
+            "min": null,
+            "max": null
+          }
+        },
+        "equipment": ["pellet_smoker"],
+        "prep": {
+          "dry_brine": {
+            "recommended": false,
+            "light_vs_heavy": null,
+            "salt_amount_per_lb": null,
+            "duration_hours_min": null,
+            "duration_hours_max": null,
+            "notes": "Keep seasoning simple for meal prep."
+          },
+          "pellicle": {
+            "recommended": false,
+            "duration_minutes_min": null,
+            "duration_minutes_max": null,
+            "notes": null
+          }
+        },
+        "cook": {
+          "smoker_temp_f_min": 225,
+          "smoker_temp_f_max": 225,
+          "cook_time_minutes_min": 20,
+          "cook_time_minutes_max": 50,
+          "placement": [
+            "atlantic_salmon_in_hotter_area",
+            "mahi_mahi_on_cooler_edge_or_upper_rack"
+          ],
+          "flip": false,
+          "wood": ["apple", "cherry", "alder"],
+          "stagger_start": {
+            "recommended": true,
+            "lead_item": "atlantic_salmon",
+            "delay_minutes_min": 15,
+            "delay_minutes_max": 20
+          }
+        },
+        "pull_temps_f": {
+          "target_min": 120,
+          "target_max": 130,
+          "by_fish": [
+            {
+              "fish": "atlantic_salmon",
+              "pull_temp_min": 125,
+              "pull_temp_max": 130,
+              "result": "forgiving and moist"
+            },
+            {
+              "fish": "mahi_mahi",
+              "pull_temp_min": 120,
+              "pull_temp_max": 125,
+              "result": "avoid drying out"
+            }
+          ]
+        },
+        "post_cook": {
+          "rest_minutes_min": null,
+          "rest_minutes_max": null,
+          "meal_prep_cooling_steps": [
+            "Pull both slightly early and let residual heat finish cooking"
+          ],
+          "serve_notes": [
+            "Best for room-temp meal prep because it preserves texture and minimizes smell"
+          ],
+          "storage_notes": [
+            "Avoid sugary glazes if fish will be reheated or eaten later"
+          ]
+        },
+        "benefits": [
+          "single smoker session",
+          "better reheating quality",
+          "less smell later",
+          "moist texture all week"
+        ],
+        "risks": [
+          "mahi-mahi dries quickly if started too early or left too long"
+        ],
+        "decision_rules": [
+          "Same smoker temp can work for both fish, but pull times must differ",
+          "Stagger start times when combining fatty and lean fish"
+        ]
+      }
+    }
+  ]
+}
