@@ -1,0 +1,27 @@
+{
+  "name": "project-yum",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "load:smoker": "node scripts/load_smoker_json.js",
+    "load:batch": "node scripts/load_batch_json.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apparaopratt/project-yum.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/apparaopratt/project-yum/issues"
+  },
+  "homepage": "https://github.com/apparaopratt/project-yum#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.100.1",
+    "dotenv": "^17.3.1"
+  }
+}

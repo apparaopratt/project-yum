@@ -1,0 +1,150 @@
+{
+  "batch_id": "cooking_batch_v2",
+  "items": [
+    {
+      "item_type": "ingredient_profile",
+      "data": {
+        "name": "broccolini",
+        "name_normalized": "broccolini",
+        "category": "vegetable",
+        "best_methods": ["stir_fry", "grill", "roast"],
+        "pairings": ["chicken_thigh", "fish", "garlic", "soy_sauce"],
+        "meal_roles": ["side", "stir_fry_component"],
+        "meal_prep_friendly": true,
+        "notes": "Cooks quickly and stays crisp; ideal for wok cooking or high-heat roasting."
+      }
+    },
+    {
+      "item_type": "ingredient_profile",
+      "data": {
+        "name": "brussels sprouts",
+        "name_normalized": "brussels_sprouts",
+        "category": "vegetable",
+        "best_methods": ["roast", "smoke", "pan_sear"],
+        "pairings": ["chicken", "bacon", "lemon", "olive_oil"],
+        "meal_roles": ["side"],
+        "meal_prep_friendly": true,
+        "notes": "Benefits from high heat for caramelization; can be smoked alongside proteins."
+      }
+    },
+    {
+      "item_type": "ingredient_profile",
+      "data": {
+        "name": "lentils",
+        "name_normalized": "lentils",
+        "category": "legume",
+        "best_methods": ["simmer", "pressure_cook"],
+        "pairings": ["tomato", "onion", "garlic", "spices"],
+        "meal_roles": ["main", "side"],
+        "meal_prep_friendly": true,
+        "notes": "High protein and fiber; good for batch cooking and reheating."
+      }
+    },
+    {
+      "item_type": "ingredient_profile",
+      "data": {
+        "name": "silken tofu",
+        "name_normalized": "silken_tofu",
+        "category": "protein",
+        "best_methods": ["raw", "soup", "light_simmer"],
+        "pairings": ["soy_sauce", "ginger", "scallion"],
+        "meal_roles": ["main", "side"],
+        "meal_prep_friendly": false,
+        "notes": "Very delicate; best used fresh rather than reheated."
+      }
+    },
+    {
+      "item_type": "ingredient_profile",
+      "data": {
+        "name": "atlantic salmon",
+        "name_normalized": "atlantic_salmon",
+        "category": "fish",
+        "best_methods": ["smoke", "grill", "pan_sear"],
+        "pairings": ["lemon", "olive_oil", "garlic"],
+        "meal_roles": ["main"],
+        "meal_prep_friendly": true,
+        "notes": "Fatty fish that holds moisture well; ideal for meal prep."
+      }
+    },
+
+    {
+      "item_type": "recipe",
+      "data": {
+        "name": "chicken thigh and broccolini stir fry",
+        "name_normalized": "chicken_thigh_broccolini_stir_fry",
+        "primary_ingredients": ["chicken_thigh", "broccolini"],
+        "method": "wok_stir_fry",
+        "steps": [
+          "Cook chicken separately in wok until browned",
+          "Remove chicken and stir fry broccolini",
+          "Add sauce and combine",
+          "Return chicken and toss together"
+        ],
+        "sauce_profile": "light_savory_bright",
+        "meal_type": "lunch_or_dinner",
+        "meal_prep_friendly": true,
+        "notes": "Keep sauce lighter (ponzu or soy + citrus) to avoid heaviness."
+      }
+    },
+    {
+      "item_type": "recipe",
+      "data": {
+        "name": "simple lentil curry",
+        "name_normalized": "simple_lentil_curry",
+        "primary_ingredients": ["lentils", "tomato", "onion"],
+        "method": "simmer",
+        "steps": [
+          "Cook lentils until tender",
+          "Prepare base with onion, garlic, spices",
+          "Combine with lentils and simmer",
+          "Adjust seasoning"
+        ],
+        "meal_type": "lunch",
+        "meal_prep_friendly": true,
+        "notes": "Improves in flavor over time; ideal for batch cooking."
+      }
+    },
+    {
+      "item_type": "recipe",
+      "data": {
+        "name": "dosa with chana masala",
+        "name_normalized": "dosa_chana_masala",
+        "primary_ingredients": ["dosa", "chickpeas"],
+        "method": "griddle_and_simmer",
+        "steps": [
+          "Prepare dosa batter and cook on griddle",
+          "Prepare chana masala separately",
+          "Serve together"
+        ],
+        "meal_type": "dinner",
+        "meal_prep_friendly": false,
+        "notes": "Better fresh; dosa texture degrades over time."
+      }
+    },
+
+    {
+      "item_type": "preference",
+      "data": {
+        "preference_type": "meal_structure",
+        "value": "heavier_lunch_lighter_dinner",
+        "notes": "User prefers heavier lunches and lighter dinners."
+      }
+    },
+    {
+      "item_type": "preference",
+      "data": {
+        "preference_type": "nutrition",
+        "value": "heart_healthy_low_sugar",
+        "notes": "Focus on whole ingredients and minimal added sugars."
+      }
+    },
+    {
+      "item_type": "preference",
+      "data": {
+        "preference_type": "protein_preference",
+        "value": "chicken_thigh_and_fish",
+        "notes": "Prefers chicken thighs and fish as primary proteins."
+      }
+    }
+  ]
+}
